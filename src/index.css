@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f7f7f4;
+  --surface: #ffffff;
+  --surface-strong: #eeeeea;
+  --text: #171717;
+  --muted: #6f6f68;
+  --border: #e2e2dc;
+  --border-strong: #bdbdb5;
+  --grid-line: rgba(0, 0, 0, 0.045);
+  --button-bg: #171717;
+  --button-bg-hover: #333333;
+  --button-text: #ffffff;
+  --focus: #4d4d4d;
+  --sans:
+    'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, 'Noto Sans SC', system-ui,
+    sans-serif;
+  --mono: 'SF Mono', 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  color: var(--text);
+  background: var(--bg);
+  font: 16px/1.6 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #10100f;
+    --surface: #171716;
+    --surface-strong: #222220;
+    --text: #f4f4ef;
+    --muted: #a0a09a;
+    --border: #30302d;
+    --border-strong: #55554f;
+    --grid-line: rgba(255, 255, 255, 0.055);
+    --button-bg: #f4f4ef;
+    --button-bg-hover: #d7d7cf;
+    --button-text: #10100f;
+    --focus: #f4f4ef;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #10100f;
+  --surface: #171716;
+  --surface-strong: #222220;
+  --text: #f4f4ef;
+  --muted: #a0a09a;
+  --border: #30302d;
+  --border-strong: #55554f;
+  --grid-line: rgba(255, 255, 255, 0.055);
+  --button-bg: #f4f4ef;
+  --button-bg-hover: #d7d7cf;
+  --button-text: #10100f;
+  --focus: #f4f4ef;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f7f7f4;
+  --surface: #ffffff;
+  --surface-strong: #eeeeea;
+  --text: #171717;
+  --muted: #6f6f68;
+  --border: #e2e2dc;
+  --border-strong: #bdbdb5;
+  --grid-line: rgba(0, 0, 0, 0.045);
+  --button-bg: #171717;
+  --button-bg-hover: #333333;
+  --button-text: #ffffff;
+  --focus: #4d4d4d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    var(--bg);
+  background-size: 24px 24px;
+}
+
+#root {
+  min-height: 100vh;
+}
